@@ -23,7 +23,7 @@ on the protobuf schema `foo.proto`. However, this requires the [protobuf compile
 
 The module exports the package
 ```
-org.ubisoft.uplay.prototojson.pub.api;
+de.zabuza.prototojson.pub.api;
 ```
 which contains an API `ProtoToJson.java` that can be used as Java library as well. An example usage could be:
 ```java
