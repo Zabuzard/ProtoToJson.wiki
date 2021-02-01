@@ -1,6 +1,6 @@
 # Introduction
 
-ProtoToJson is a tool to decode and view binary protobuf messages as readable JSON.
+**ProtoToJson** is a tool to decode and view binary protobuf messages as readable JSON.
 
 It is able to decode any message, provided a descriptor of its protobuf schema was put into its cache.
 
